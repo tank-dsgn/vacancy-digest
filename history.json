@@ -736,5 +736,23 @@
   "remote_share": 33,
   "eng_share": 12,
   "resp_median": 624
+ },
+ {
+  "date": "2026-12-20",
+  "total": 109,
+  "ok": 46,
+  "new": 0,
+  "new_ok": 0,
+  "week": 54,
+  "week_fresh": 28,
+  "reposted_share": 32,
+  "salary_share": 31,
+  "mid_median": 1505,
+  "mid_p25": 786,
+  "mid_p75": 1740,
+  "mid_n": 25,
+  "remote_share": 36,
+  "eng_share": 12,
+  "resp_median": 646
  }
 ]
