@@ -970,5 +970,23 @@
   "remote_share": 29,
   "eng_share": 13,
   "resp_median": 629
+ },
+ {
+  "date": "2027-01-02",
+  "total": 85,
+  "ok": 37,
+  "new": 0,
+  "new_ok": 0,
+  "week": 33,
+  "week_fresh": 12,
+  "reposted_share": 32,
+  "salary_share": 33,
+  "mid_median": 1562,
+  "mid_p25": 1000,
+  "mid_p75": 1875,
+  "mid_n": 21,
+  "remote_share": 29,
+  "eng_share": 14,
+  "resp_median": 632
  }
 ]
